@@ -1,0 +1,1 @@
+﻿export default function RacingAeolusTab() { return (<div className="p-8 rounded-2xl border border-dashed border-slate-700 bg-slate-900/50"><h2 className="text-2xl font-bold text-white">Racing Aeolus (TODO: Task 3)</h2><p className="text-slate-400 mt-2">Yaris konsepti, neden katildigimiz ve Hollanda sureci buraya gelecek.</p></div>); }

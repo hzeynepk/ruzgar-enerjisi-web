@@ -1,0 +1,1 @@
+﻿export default function TeamTab() { return (<div className="p-8 rounded-2xl border border-dashed border-slate-700 bg-slate-900/50"><h2 className="text-2xl font-bold text-white">Ekip (TODO: Task 2)</h2><p className="text-slate-400 mt-2">Yonetim ve alt muhendislik birimleri buraya gelecek.</p></div>); }

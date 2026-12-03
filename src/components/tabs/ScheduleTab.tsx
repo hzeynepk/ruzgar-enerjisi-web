@@ -1,0 +1,1 @@
+﻿export default function ScheduleTab() { return (<div className="p-8 rounded-2xl border border-dashed border-slate-700 bg-slate-900/50"><h2 className="text-2xl font-bold text-white">Takvim (TODO: Task 5)</h2><p className="text-slate-400 mt-2">Uretim asamalari, test tarihleri ve yaris takvimi buraya gelecek.</p></div>); }
